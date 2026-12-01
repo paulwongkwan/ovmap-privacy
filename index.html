@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OV Map: NL Transit Live — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for OV Map: NL Transit Live (com.prismsix.ovmap), the live Dutch public transport map and on-device route planner for Android.">
+  <style>
+    :root {
+      --green: #0b5d45;
+      --green-deep: #063d2d;
+      --mint: #d9f2e7;
+      --ink: #14201c;
+      --muted: #53655f;
+      --line: #dce7e2;
+      --amber: #e9a400;
+      --bg: #f6faf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 17px/1.65 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      -webkit-text-size-adjust: 100%;
+    }
+    header {
+      background: linear-gradient(150deg, var(--green) 0%, var(--green-deep) 100%);
+      color: #fff;
+      padding: 56px 24px 48px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: .01em; }
+    .mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: var(--amber);
+      display: grid; place-items: center;
+      color: var(--green-deep); font-size: 19px; font-weight: 800;
+    }
+    h1 { font-size: clamp(30px, 5vw, 42px); line-height: 1.15; margin: 30px 0 10px; }
+    header p { margin: 0; color: #c8e5d8; font-size: 15px; }
+    main { padding: 8px 24px 72px; }
+    section {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 28px;
+      margin: 22px 0;
+    }
+    h2 { font-size: 19px; margin: 0 0 12px; letter-spacing: .01em; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 0 0 12px; padding-left: 20px; color: var(--muted); }
+    ul:last-child { margin-bottom: 0; }
+    li { margin: 6px 0; }
+    strong { color: var(--ink); }
+    a { color: var(--green); }
+    code {
+      background: var(--mint); color: var(--green-deep);
+      padding: 2px 6px; border-radius: 6px; font-size: 14px;
+    }
+    .pill {
+      display: inline-block; background: var(--mint); color: var(--green-deep);
+      font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+      padding: 6px 12px; border-radius: 999px; margin-bottom: 18px;
+    }
+    footer { color: var(--muted); font-size: 14px; padding: 0 24px 56px; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0f1613; --ink: #eaf4ef; --muted: #a8bdb4; --line: #24352e; }
+      section { background: #16211c; }
+      code { background: #1d3028; color: #cdeee0; }
+      a { color: #6bd4ad; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand"><span class="mark">OV</span> OV Map: NL Transit Live</div>
+      <h1>Privacy policy</h1>
+      <p>Effective 1 December 2026 · Android app <code>com.prismsix.ovmap</code> · published by Yamahabi / PrismSix</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <span class="pill">Summary</span>
+      <p><strong>OV Map: NL Transit Live has no user accounts, no analytics, and no user profiling or tracking.</strong>
+        The app uses two third-party SDKs: <strong>Google AdMob</strong> (which fills contextual
+        banner ads on the stop board, the vehicle detail sheet, and the settings screen) and
+        <strong>Firebase Crashlytics</strong> (for crash diagnostics only — there is no Firebase
+        Analytics). The app does <strong>not</strong> read your advertising ID: the build removes
+        the <code>AD_ID</code> permission, so ads are contextual. The map, directions, search, and
+        line screens carry no ads.</p>
+      <p>Location access is strictly optional, processed ephemerally, and never stored or retained
+        by Yamahabi / PrismSix.</p>
+    </section>
+
+    <section>
+      <h2>Location</h2>
+      <p>With your permission, OV Map accesses optional <strong>Precise</strong> and
+        <strong>Approximate</strong> location to:</p>
+      <ul>
+        <li>centre the map on your current position,</li>
+        <li>list nearby public-transport stops and stations, and</li>
+        <li>let you use "My location" as a route origin or destination in the on-device route
+          planner.</li>
+      </ul>
+      <p>All transit routing is computed locally on your device. However, location coordinates may
+        be transmitted ephemerally over encrypted HTTPS connections in the following cases:</p>
+      <ul>
+        <li><strong>OpenFreeMap</strong> (<code>tiles.openfreemap.org</code>) receives the map
+          viewport / tile coordinates required to fetch map tiles for the area you are viewing.</li>
+        <li><strong>PDOK Locatieserver</strong> (<code>api.pdok.nl</code>) receives coordinates
+          when you optionally resolve a street address, reverse-geocode your current position, or
+          look up a dropped map pin.</li>
+        <li><strong>Google AdMob</strong> derives coarse/approximate location from your IP address
+          when serving and measuring contextual banner ads on the stop board, vehicle detail sheet,
+          and settings screen.</li>
+      </ul>
+      <p><strong>Yamahabi / PrismSix never stores, logs, or retains your location.</strong> Location
+        permission is strictly optional: you can deny it and still use the app (the map opens on
+        the Netherlands instead, and you can pick any stop, station, or address manually). You can
+        revoke location permission at any time in Android Settings.</p>
+    </section>
+
+    <section>
+      <h2>Data stored on your device</h2>
+      <p>The app stores the following data locally on your device in a SQLite database and Android
+        preferences:</p>
+      <ul>
+        <li>the bundled GTFS public-transport timetable and route geometry,</li>
+        <li>the cached latest live transit snapshot,</li>
+        <li>your saved stops (favourites) and saved journeys,</li>
+        <li>your recent routes and searched places, and</li>
+        <li>your routing preferences and app settings (such as language, transfer tightness, and
+          favourite-stop alert notification settings).</li>
+      </ul>
+      <p>This information stays on your device and is removed when you clear the app's data or
+        uninstall the app.</p>
+    </section>
+
+    <section>
+      <h2>Network requests</h2>
+      <p>To display live transit information, maps, and optional address lookups, the app sends
+        encrypted HTTPS requests to:</p>
+      <ul>
+        <li><strong>OVapi / NDOV Loket</strong> (<code>gtfs.ovapi.nl</code>) for live vehicle
+          positions, trip updates, timetables, and service alerts;</li>
+        <li><strong>NS</strong> (<code>gateway.apiportal.ns.nl</code>) for InfoPlus train
+          departures and arrivals and Virtual Train API rail data;</li>
+        <li><strong>OpenFreeMap</strong> (<code>tiles.openfreemap.org</code>) for map tiles and
+          fonts;</li>
+        <li><strong>PDOK Locatieserver</strong> (<code>api.pdok.nl</code>) for optional Dutch street
+          address and postcode search and reverse geocoding of coordinates / dropped pins;</li>
+        <li><strong>Google AdMob</strong> (<code>googleads.g.doubleclick.net</code> and related
+          Google ad domains) for the contextual banners on the stop board, vehicle detail sheet, and
+          settings screen (the map, directions, search, and line screens remain ad-free).</li>
+      </ul>
+      <p>These requests contain only the parameters needed to fulfil them (such as the route, stop,
+        map tile, or address query) together with standard network metadata such as your IP address.
+        Each provider processes requests under its own privacy policy. Yamahabi / PrismSix does not
+        receive or retain those requests.</p>
+    </section>
+
+    <section>
+      <h2>Advertising</h2>
+      <p>Three screens can show one banner ad each, served by Google AdMob: the station and stop
+        board, the vehicle detail sheet, and the settings screen. The map, directions, search, and
+        line screens carry no ads.</p>
+      <p>OV Map does <strong>not</strong> read or use your advertising ID. The build removes the
+        <code>AD_ID</code> permission, so the Google Mobile Ads SDK cannot read a device advertising
+        identifier: banners are selected from app and page context instead (contextual ads).</p>
+      <p>To request and measure a banner, Google may process your IP address (and
+        coarse/approximate location derived from it), device and app information, and ad interaction
+        data (such as whether you tapped a banner). Google processes that data as an independent
+        controller under
+        <a href="https://policies.google.com/technologies/ads">Google's advertising policies</a>.
+        Yamahabi / PrismSix never receives or stores ad data.</p>
+      <p>Where consent is required — including the EEA, the UK, and Switzerland, which covers this
+        app's Dutch audience — the app asks through Google's User Messaging Platform (UMP) before
+        the first ad is requested and remembers your choice. If you decline, no ad is requested and
+        each screen renders without a banner.</p>
+      <p>Because no advertising ID is used, there is no personalised-ads profile to opt out of
+        inside OV Map. You can still reset or delete the advertising ID used by other apps in
+        <strong>Android Settings → Google → Ads</strong>; that setting does not affect this app's
+        contextual banners.</p>
+    </section>
+
+    <section>
+      <h2>Crash reports</h2>
+      <p>When the app fails, <strong>Firebase Crashlytics</strong> sends a diagnostic report so the
+        fault can be found and fixed. A report contains the stack trace, app version and build,
+        device model and Android version, whether the app was in the foreground, and a random
+        installation identifier created by Crashlytics. It does <strong>not</strong> contain the
+        stops or addresses you searched for, your saved journeys, the lines you viewed, or your
+        location — the app never attaches that data to crash reports.</p>
+      <p>Crash reports are stored in Google's Firebase service under the developer's account and are
+        used solely for diagnosing faults. Crashlytics is the only Firebase product in this build —
+        there is no Firebase Analytics, no sign-in, and no cloud user database.</p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>OV Map is a general-audience transport app and is not directed at children under 13. The
+        app does not knowingly collect personal information from children.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>If this policy changes, the updated version will be published at this URL before the
+        changed app is released.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy or your privacy in OV Map:
+        <a href="mailto:prism6production@gmail.com">prism6production@gmail.com</a> or
+        <a href="mailto:paulwongkwan@gmail.com">paulwongkwan@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    OV Map: NL Transit Live is an independent app published by Yamahabi / PrismSix and is not
+    affiliated with OVapi, NS, NDOV Loket, PDOK, or OpenFreeMap. Map data © OpenStreetMap
+    contributors.
+  </footer>
+</body>
+</html>
